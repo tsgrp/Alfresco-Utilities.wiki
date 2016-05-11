@@ -1,7 +1,5 @@
 ## Alfresco Autonumbering
 
-SVN Location:  http://svn.tsgrp.com/repos/AlfrescoModules/trunk/tsg/autonumber/autonumber-alfresco-amp
-
 Configuration Folder Location (must be created in Alfresco):  /Company Home/Data Dictionary/Autonumber Configuration
 
 Configuration Parameters:
