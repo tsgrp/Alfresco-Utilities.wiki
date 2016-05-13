@@ -4,6 +4,8 @@ Source Repo at: http://svn.tsgrp.com/repos/AlfrescoModules/trunk/tsg/aspectSecur
 With the new Aspect-based security configuration in Alfresco, it's now possible to apply pre-configured permissions group to user groups, based on the properties of a document in Alfresco.
 
 As the document's properties change, or the security configurations change, the module will automatically update the relevant documents' permissions.
+
+Note that using the OpenContent Aspect Security and using this security are mutually exclusive; because the OC Aspect Security overwrites whatever security exists before, it will take precedence. 
 ##Requirements
 Setting up this configuration is a multi-step process, and before beginning, make sure that you have the following information:
 - The permission groups you wish to apply. These need to be configured in Alfresco at the time the dynamic security is being setup. Here is an example of a permission group configuration: 
@@ -23,6 +25,8 @@ This permission group allows Read, Write, Add Children, Checkout, Checkin, and C
 - The user groups or usernames who receive which permission groups.
 - The object types which you wish to apply dynamic security to have the new sec:aspectSecured aspect applied to them.
 - In Data Dictionary, the folder "Security Configuration" is created. 
+
+It is important to note that all documents with the sec:aspectSecured aspect applied to them will have the new security applied, when the configuration applies; if documents lack this aspect, they will be completely unaffected by any security configuration.
 ##Setting up the Security Template for the Security Configuration
 The first step in setting up a security configuration is creating the template. The template file is a contentless object which holds information on the types which the configuration object applies to, as well as the attributes which apply to the configuration objects within it. 
 
