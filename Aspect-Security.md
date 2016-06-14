@@ -44,6 +44,7 @@ An example of a call to create a template is provided below:
 ```
 http://localhost:8080/alfresco/service/tsgrp/security/createSecurityTemplate?params={     "name":"genericTemplateName",     "applicableTypes": ["tsg:typeToApplySecurityTo"],     "psAttributePatterns" : "ps_${tsg:attrToApplyOn}" }
 ```
+Note that there is no security ticket along with this call - you'll need to perform some form of authorization with these requests.
 ##Setting up the Security Configuration Object
 The configuration object itself holds the instructions on what authority values receive which permission group. Similar to the template object, the configuration object can be created by a call to a webscript with JSON which holds the information. An example of a "params" parameter which holds this information is provided below:
 ```
