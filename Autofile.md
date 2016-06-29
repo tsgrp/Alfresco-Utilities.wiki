@@ -3,22 +3,17 @@
 SVN Location:  http://svn.tsgrp.com/repos/AlfrescoModules/trunk/tsg/autofile 
 
 ### Configuration Folder
-Location must be created in Alfresco:  `/Company Home/Data Dictionary/Autofile Configuration`
-
-`EVERYONE` should have Consumer access to this folder.
+**Location must be created in Alfresco:**  `/Company Home/Data Dictionary/Autofile Configuration`
 
 ### Configuration Parameters:
-
-Param Name | Type / Required | Description
---- | --- | ---
-name | String, required | name for the auto-file configuration object.  Can be anything, but must be unique
-rootPath | String, required | path to the root Alfresco folder where auto-filed content will be stored
-types | List<String>, required | list of content types that the auto-file configuration applies to (must be in QName format, e.g. `{http://www.alfresco.org/model/content/1.0}content`)
-propertiesList | List<String>, required | list of metadata properties that determines the folder path that content will be auto-filed into. For example, if you wanted to file documents by 2 metadata fields, "Project Name" and "Document Type", you’d configure auto-filing for these two properties, and then new content would be filed into the folder, `/{Root Path}/{Project Name}/{Document Type}` (must be in QName format, e.g. `{http://www.alfresco.org/model/content/1.0}content`)
-autoCreateFolders | Boolean, optional – default true | indicates whether folders should be automatically created if they don’t already exist in the repository
-autoCreateFolderType | String, required if autoCreateFolders is true | if folders are to be automatically created, this property is used to configure the content type that new folders will be created as (must be in QName format, e.g. `{http://www.alfresco.org/model/content/1.0}folder`)
-autoRenameDuplicates | Boolean, optional – default true | tells the system whether or not to automatically rename a document if a document with the same name already exists in the target folder during auto-filing
-dateFormat | String, optional – default “MM-dd-yyyy” | if you will need to autofile by a date string property, you have the option to set the date format here
+- name (String, required) – name for the auto-file configuration object.  Can be anything, but must be unique.
+- rootPath (String, required) – path to the root Alfresco folder where auto-filed content will be stored
+- types (List<String>, required) – list of content types that the auto-file configuration applies to (must be in QName format, e.g. “{http://www.alfresco.org/model/content/1.0}content”)
+- propertiesList (List<String>, required) – list of metadata properties that determines the folder path that content will be auto-filed into. For example, if you wanted to file documents by 2 metadata fields, “Project Name” and “Document Type,” you’d configure auto-filing for these two properties, and then new content would be filed into the folder, “/{Root Path}/{Project Name}/{Document Type}” (must be in QName format, e.g. “{http://www.alfresco.org/model/content/1.0}content”)
+- autoCreateFolders (Boolean, optional – default true) – indicates whether folders should be automatically created if they don’t already exist in the repository
+- autoCreateFolderType (String, required if autoCreateFolders is true) – if folders are to be automatically created, this property is used to configure the content type that new folders will be created as (must be in QName format, e.g. “{http://www.alfresco.org/model/content/1.0}folder”)
+- autoRenameDuplicates (Boolean, optional – default true) – this flag tells the system whether or not to automatically rename a document if a document with the same name already exists in the target folder during auto-filing
+- dateFormat (String, optional – default “MM-dd-yyyy”) – if you will need to autofile by a date string property, you have the option to set the date format here
 
 ### Sample REST Call to Configure Autofiling
 
