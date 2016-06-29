@@ -2,8 +2,10 @@
 
 SVN Location:  http://svn.tsgrp.com/repos/AlfrescoModules/trunk/tsg/autofile 
 
-Configuration Folder Location (must be created in Alfresco):  /Company Home/Data Dictionary/Autofile Configuration
-Configuration Parameters:
+### Configuration Folder
+**Location must be created in Alfresco:**  `/Company Home/Data Dictionary/Autofile Configuration`
+
+### Configuration Parameters:
 - name (String, required) – name for the auto-file configuration object.  Can be anything, but must be unique.
 - rootPath (String, required) – path to the root Alfresco folder where auto-filed content will be stored
 - types (List<String>, required) – list of content types that the auto-file configuration applies to (must be in QName format, e.g. “{http://www.alfresco.org/model/content/1.0}content”)
@@ -18,7 +20,4 @@ Configuration Parameters:
 ```http://<SERVER>:<PORT>/alfresco/service/tsgrp/autofile/createAutofileConfig?params={"name":"Department - Region","rootPath":"Company Home/Sites/tsg-add-ons-demo/documentLibrary/Autofiling","types":["{http://www.tsgrp.com/model/tao/1.0}tao:content"],"propertiesList":["{http://www.tsgrp.com/model/tao/1.0}department","{http://www.tsgrp.com/model/tao/1.0}region"],"autoCreateFolders":"true","autoCreateFolderType":"{http://www.alfresco.org/model/content/1.0}folder","autoRenameDuplicates":"true"}```
 
 ### Autofile Aspect
-- The autofiled aspect (af:autofiled) must be applied to content in order for it to be autofiled.  The easiest way to do this is to make the autofiled aspect mandatory for any content types that are to be autofiled.  The aspect can also be applied manually.
-
-
-Private repo at http://svn.tsgrp.com/repos/AlfrescoModules/trunk/tsg/autofile
+- The autofiled aspect, `af:autofiled`, must be applied to content in order for it to be autofiled.  The easiest way to do this is to make the autofiled aspect mandatory for any content types that are to be autofiled.  The aspect can also be applied manually.
