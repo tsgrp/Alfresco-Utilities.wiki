@@ -24,6 +24,6 @@ SVN Location:  http://svn.tsgrp.com/repos/AlfrescoModules/trunk/tsg/autofile
 ```http://<SERVER>:<PORT>/alfresco/service/tsgrp/autofile/createAutofileConfig?params={"name":"Department - Region","rootPath":"Company Home/Sites/tsg-add-ons-demo/documentLibrary/Autofiling","types":["{http://www.tsgrp.com/model/tao/1.0}tao:content"],"propertiesList":["{http://www.tsgrp.com/model/tao/1.0}department","{http://www.tsgrp.com/model/tao/1.0}region"],"autoCreateFolders":"true","autoCreateFolderType":"{http://www.alfresco.org/model/content/1.0}folder","autoRenameDuplicates":"true","priority":"1","criteriaProperties":["{http://www.alfresco.org/model/content/1.0}title","{http://www.alfresco.org/model/content/1.0}description"],"criteriaRegexes":["A","B"]}```
 
 ### Autofile Aspect
-Autofile aspect URI: `http://www.tsgrp.com/model/autofile/1.0`
+Autofile model URI: `http://www.tsgrp.com/model/autofile/1.0`
 
 The autofiled aspect, `af:autofiled`, must be applied to content in order for it to be autofiled.  The easiest way to do this is to make the autofiled aspect mandatory for any content types that are to be autofiled.  The aspect can also be applied manually.
