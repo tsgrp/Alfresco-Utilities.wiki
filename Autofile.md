@@ -5,6 +5,8 @@ SVN Location:  http://svn.tsgrp.com/repos/AlfrescoModules/trunk/tsg/autofile
 ### Configuration Folder
 **Location must be created in Alfresco:**  `/Company Home/Data Dictionary/Autofile Configuration`
 
+The `EVERYONE` authority must have Consumer permissions on this folder in order to be able to read the autofile configuration.
+
 ### Configuration Parameters:
 - **name** (String, required) – name for the auto-file configuration object.  Can be anything, but must be unique.
 - **rootPath** (String, required) – path to the root Alfresco folder where auto-filed content will be stored
