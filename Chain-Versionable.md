@@ -8,3 +8,5 @@ Share AMP:
 
 Alfresco AMP:
 `mvn clean package`
+
+To utilize chain versionable, ensure that your object model incorporates a type such that it contains the mandatory aspects of `cm:versionable` and `cvn:chainVersionable` in that order. That's it!
