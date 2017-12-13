@@ -73,8 +73,11 @@ The configuration object itself holds the instructions on what authority values 
 ```
 
 Here, we specify the configName as the (bracketed) attribute values we want this security configuration to apply to. This will become the name (without brackets) of the configuration object, and is how the security behaviour knows which documents to apply the security configuration to. In our above example, any document with the type "tsg:typeToApplySecurityTo" and the attributes "attrValue" and "otherAttrValue" on the attributes "tsg:attrToApplyOn" and "tsg:otherAttrToApplyOn", respectively, will have the authority value configuration applied to it. 
+
 The specific authority values given are the groups who receive which permission groups. Group A will receive Permission Group A on all documents which match the above criteria, Group B will receive PermitGroupA, etc.
 Note that upon creation of the security object, it will query the repository, and apply the specified permission groups to the specified authority values(groups or usernames).
+
+Note that an authorityValue key may be a fully qualified property attribute name. This allows you to do cool things like setting a username or a groupname dynamically to a given permission level based on an attribute value. Note this is not supported in a repeating value yet.
 
 ## What happens next?
 
