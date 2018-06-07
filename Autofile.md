@@ -24,7 +24,8 @@ The `EVERYONE` authority must have Consumer permissions on this folder in order 
 
 ### Sample REST Call to Configure Autofiling
 
-```http://<SERVER>:<PORT>/alfresco/service/tsgrp/autofile/createAutofileConfig?params={"name":"Department - Region","rootPath":"Company Home/Sites/tsg-add-ons-demo/documentLibrary/Autofiling","types":["{http://www.tsgrp.com/model/tao/1.0}content"],
+```
+http://<SERVER>:<PORT>/alfresco/service/tsgrp/autofile/createAutofileConfig?params={"name":"Department - Region","rootPath":"Company Home/Sites/tsg-add-ons-demo/documentLibrary/Autofiling","types":["{http://www.tsgrp.com/model/tao/1.0}content"],
 "propertiesList":[
 "{http://www.tsgrp.com/model/tao/1.0}department",
 "{http://www.tsgrp.com/model/tao/1.0}region"
@@ -35,7 +36,8 @@ The `EVERYONE` authority must have Consumer permissions on this folder in order 
 "priority":"1",
 "criteriaProperties":["{http://www.alfresco.org/model/content/1.0}title",
 "{http://www.alfresco.org/model/content/1.0}description"],
-"criteriaRegexes":["A","B"]}```
+"criteriaRegexes":["A","B"]}
+```
 
 ### Autofile Aspect
 Autofile model URI: `http://www.tsgrp.com/model/autofile/1.0`
