@@ -39,6 +39,8 @@ http://<SERVER>:<PORT>/alfresco/service/tsgrp/autofile/createAutofileConfig?para
 "criteriaRegexes":["A","B"]}
 ```
 
+Authorization for an admin user must be included. In Postman, switch to the `Authorization` tab. In the `TYPE` dropdown, select `Basic Auth` and then enter in an admin user's credentials.
+
 ### Autofile Aspect
 Autofile model URI: `http://www.tsgrp.com/model/autofile/1.0`
 
