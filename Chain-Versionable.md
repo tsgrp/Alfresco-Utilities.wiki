@@ -12,4 +12,4 @@ Alfresco AMP:
 
 To utilize chain versionable, ensure that your object model incorporates a type such that it contains the mandatory aspects of `cm:versionable` and `cvn:chainVersionable` in that order. That's it!
 
-If you are using TSG Autofile make sure to set the following in your project-placeholders.properties: `chain.versionable.new.version.behaviors.disable=af:autofiled`
+If you are using TSG Autofile make sure to add the af:autofiled entry to the end of the behaviors to disable property in your project-placeholders.properties: `chain.versionable.new.version.behaviors.disable=af:autofiled`
